@@ -123,5 +123,3 @@ The plugin reports `Message accepted by SMTP server.` when the relay accepts a m
 ## Version
 
 Current source version: **1.1**.
-
-The supplied source has not been independently compiled or tested against an SMTP relay as part of this documentation update.
